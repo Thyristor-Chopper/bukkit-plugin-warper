@@ -1,0 +1,6 @@
+name: Warper
+main: com.pb.advancedtp.Warper
+version: 1.4
+api-version: 1.13
+commands: 
+softdepend: ['Multiverse-Core']
